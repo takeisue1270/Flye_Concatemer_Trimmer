@@ -265,9 +265,9 @@ It never applies such a shift on its own.
 The output is plain FASTA, so any aligner or sequence viewer can take it, for
 example SnapGene's *Import Aligned Sequence…*. It is already on the reference's
 strand and begins at the reference's first base, which is what such a command
-needs to line it up. This tool has not been tested against a particular
-viewer's import, so open the result and check it there. The tool does not read
-or write any editor's own file format.
+needs to line it up. Aligned sequences made from this tool's output were
+checked by eye in SnapGene on real whole-plasmid runs; other viewers were not
+tried. The tool does not read or write any editor's own file format.
 
 ## Limitations
 
