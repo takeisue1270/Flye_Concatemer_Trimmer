@@ -298,6 +298,13 @@ it, and it names it only to say which sequencer's data it expects.
 Citation metadata is in [`CITATION.cff`](CITATION.cff), which GitHub renders
 under "Cite this repository".
 
+Cite this software as:
+
+- Takesue H. Flye_Concatemer_Trimmer. Zenodo.
+  doi:[10.5281/zenodo.24611535](https://doi.org/10.5281/zenodo.24611535)
+  (the DOI stands for all versions; v1.0.0 is
+  [10.5281/zenodo.24611536](https://doi.org/10.5281/zenodo.24611536))
+
 Cite the tools this one works with as well:
 
 - Takesue H. In-house Whole Plasmid Sequencing. Zenodo.
