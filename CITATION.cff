@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: Flye_Concatemer_Trimmer
+message: >-
+  If you use this software, please cite it using the metadata from this file.
+type: software
+authors:
+  - given-names: Hiroaki
+    family-names: Takesue
+    orcid: "https://orcid.org/0000-0001-8585-5494"
+    affiliation: >-
+      Division of Transcriptomics, Medical Institute of Bioregulation,
+      Kyushu University
+repository-code: https://github.com/takeisue1270/Flye_Concatemer_Trimmer
+url: https://github.com/takeisue1270/Flye_Concatemer_Trimmer
+abstract: >-
+  A command-line tool that cuts Flye whole-plasmid assemblies holding two turns
+  of the plasmid down to one turn, aligns that copy to the plasmid's reference,
+  and writes it as FASTA on the reference's strand and from its first base. A
+  CSV table says which sample sits on which barcode. With a GenBank reference,
+  it reports differences that fall inside annotated CDS and promoter features.
+keywords:
+  - whole-plasmid sequencing
+  - Oxford Nanopore
+  - Flye
+  - concatemer
+  - sequence verification
+license: MIT
+version: 1.0.0
+date-released: '2026-11-27'
+references:
+  - type: software
+    title: In-house Whole Plasmid Sequencing
+    authors:
+      - given-names: Hiroaki
+        family-names: Takesue
+    doi: 10.5281/zenodo.21930531
+    url: https://github.com/takeisue1270/In-house-whole-plasmid-sequencing
