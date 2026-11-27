@@ -15,9 +15,9 @@ url: https://github.com/takeisue1270/Flye_Concatemer_Trimmer
 abstract: >-
   A command-line tool that cuts Flye whole-plasmid assemblies holding two turns
   of the plasmid down to one turn, aligns that copy to the plasmid's reference,
-  and writes it as FASTA on the reference's strand and from its first base. A
-  CSV table says which sample sits on which barcode. With a GenBank reference,
-  it reports differences that fall inside annotated CDS and promoter features.
+  and writes it as FASTA on the reference's strand and from its first base.
+  With a GenBank reference, it reports differences that fall inside annotated
+  CDS and promoter features.
 keywords:
   - whole-plasmid sequencing
   - Oxford Nanopore

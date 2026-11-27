@@ -260,15 +260,6 @@ shift would line them all up and prints the flag to use, for example:
 
 It never applies such a shift on its own.
 
-## Using the result
-
-The output is plain FASTA, so any aligner or sequence viewer can take it, for
-example SnapGene's *Import Aligned Sequence…*. It is already on the reference's
-strand and begins at the reference's first base, which is what such a command
-needs to line it up. Aligned sequences made from this tool's output were
-checked by eye in SnapGene on real whole-plasmid runs; other viewers were not
-tried. The tool does not read or write any editor's own file format.
-
 ## Limitations
 
 * The alignment is a global alignment of one assembly against one reference. It
@@ -298,10 +289,9 @@ This is a research tool, provided as is and without warranty of any kind, as the
 clinical use. What it reports is an alignment of an assembly to a reference, not
 a verdict on a clone: check any construct yourself before you rely on it.
 
-SnapGene and Dotmatics, and Oxford Nanopore Technologies, belong to the
-companies that make them. This project is independent of both: not affiliated
-with, endorsed by, or supported by either, and it names them only to say which
-sequencer's data it expects and which program can open its output.
+Oxford Nanopore Technologies belongs to the company that makes it. This
+project is independent of it: not affiliated with, endorsed by, or supported by
+it, and it names it only to say which sequencer's data it expects.
 
 ## Citation
 

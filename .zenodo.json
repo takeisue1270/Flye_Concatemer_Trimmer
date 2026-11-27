@@ -1,7 +1,7 @@
 {
   "title": "Flye_Concatemer_Trimmer",
   "upload_type": "software",
-  "description": "<p>A command-line tool that cuts Flye whole-plasmid assemblies holding two turns of the plasmid down to one turn, aligns that copy to the plasmid's reference, and writes it as FASTA on the reference's strand and from its first base. A CSV table says which sample sits on which barcode. With a GenBank reference, it reports differences that fall inside annotated CDS and promoter features.</p>",
+  "description": "<p>A command-line tool that cuts Flye whole-plasmid assemblies holding two turns of the plasmid down to one turn, aligns that copy to the plasmid's reference, and writes it as FASTA on the reference's strand and from its first base. With a GenBank reference, it reports differences that fall inside annotated CDS and promoter features.</p>",
   "license": "mit-license",
   "access_right": "open",
   "version": "v1.0.0",
