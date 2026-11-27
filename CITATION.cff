@@ -25,6 +25,11 @@ keywords:
   - concatemer
   - sequence verification
 license: MIT
+doi: 10.5281/zenodo.24611535
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24611536
+    description: Version 1.0.0
 version: 1.0.0
 date-released: '2026-11-27'
 references:
